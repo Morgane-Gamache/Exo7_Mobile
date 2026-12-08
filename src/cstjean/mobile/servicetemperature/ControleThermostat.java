@@ -1,11 +1,11 @@
 package cstjean.mobile.servicetemperature;
 
 /**
- * Classe ControleThermostat gêre les appels aux services de la compagnie.
+ * Classe ControleThermostat gère les appels aux services de la compagnie.
  *
  * @author Morgane Gamache, Ian LeBlanc
  */
-public class ControleThermostat {
+class ControleThermostat {
     /**
      * Variable serviceTemperature pour pouvoir faire un appel au service ServiceTemperature.
      */
@@ -17,7 +17,7 @@ public class ControleThermostat {
     private final ServiceThermostat serviceThermostat;
 
     /**
-     * Variable temperaturePrecedente pour garder en mémoire la valeur de la dernière température lue.
+     * Variable temperaturePrecedente pour garder en mémoire la valeur de la dernière température lue et acceptée.
      */
     private Double temperaturePrecedente;
 
@@ -25,7 +25,7 @@ public class ControleThermostat {
      * Constructeur de la classe. Assigne les services.
      *
      * @param serviceTemperature est le service permettant de lire la température.
-     * @param serviceThermostat est le service permettant de controler la température.
+     * @param serviceThermostat est le service permettant de contrôler la température.
      */
     public ControleThermostat(ServiceTemperature serviceTemperature, ServiceThermostat serviceThermostat) {
         this.serviceTemperature = serviceTemperature;
@@ -33,7 +33,7 @@ public class ControleThermostat {
     }
 
     /**
-     * Méthode permettant d'appeler le service de température pour avoir un lecture. Appelle aussi les méthodes
+     * Méthode permettant d'appeler le service de température pour avoir une lecture. Appelle aussi les méthodes
      * du service de thermostat pour démarrer le chauffage si la température est trop basse ou bien d'arrêter le
      * chauffage si la température est trop élevée.
      */

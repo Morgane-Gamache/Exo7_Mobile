@@ -5,14 +5,14 @@ package cstjean.mobile.servicetemperature;
  *
  * @author Morgane Gamache, Ian LeBlanc
  */
-public interface ServiceThermostat {
+interface ServiceThermostat {
     /**
-     * Démarre le chauffage lorsqu'appelé (augmente la température).
+     * Démarre le chauffage lorsqu'il est appelé (augmente la température).
      */
     void demarrerChauffage();
 
     /**
-     * Arrête le chauffage lorsqu'appelé (la température commence à baisser).
+     * Arrête le chauffage lorsqu'il est appelé (la température commence à baisser).
      */
     void arreterChauffage();
 }
