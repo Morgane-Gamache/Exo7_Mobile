@@ -1,10 +1,16 @@
+import static org.mockito.Mockito.*;
+
 import cstjean.mobile.servicetemperature.ControleThermostat;
 import cstjean.mobile.servicetemperature.ServiceTemperature;
 import cstjean.mobile.servicetemperature.ServiceThermostat;
-import org.junit.Before;
 import org.junit.Test;
-import static org.mockito.Mockito.*;
 
+/**
+ * Classe de test TestControleThermostat simule des appels aux services et vérifie que notre classe ControleThermostat
+ * fasse ces appels correctement.
+ *
+ * @author Morgane Gamache, Ian LeBlanc
+ */
 public class TestControleThermostat {
     @Test
     public void testControleThermostat() {
